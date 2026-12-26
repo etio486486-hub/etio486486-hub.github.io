@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://etio486486-hub.github.io/hanttam-jeonggwan/sitemap.xml
