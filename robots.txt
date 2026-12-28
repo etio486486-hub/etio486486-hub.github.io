@@ -22,4 +22,5 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
+Sitemap: https://etio486486-hub.github.io/sitemap.xml
 Sitemap: https://etio486486-hub.github.io/hanttam-jeonggwan/sitemap.xml
